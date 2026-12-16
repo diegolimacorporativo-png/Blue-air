@@ -17,7 +17,7 @@ p{margin:0}a{color:inherit}button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 nav{position:fixed;inset:0 0 auto;z-index:30;height:calc(92*var(--u));min-height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc(56*var(--u)))}
 nav .logo{white-space:nowrap;display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:500;font-size:max(15px,calc(18*var(--u)));letter-spacing:-.01em}
-nav ul{position:absolute;left:calc(615*var(--u));display:flex;gap:calc(40*var(--u));list-style:none;margin:0;padding:0}
+nav ul{position:absolute;left:calc(400*var(--u));display:flex;gap:calc(40*var(--u));list-style:none;margin:0;padding:0}
 nav ul a{text-decoration:none;font-weight:600;font-size:max(11px,calc(12.5*var(--u)));letter-spacing:.09em;text-transform:uppercase;color:var(--mute);transition:color .2s}
 nav ul a:hover{color:var(--ink)}
 .pill{white-space:nowrap;display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:max(11px,calc(12.5*var(--u)));letter-spacing:.09em;text-transform:uppercase;border:0;cursor:pointer;transition:transform .2s}
@@ -228,7 +228,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 /* Logo oficial */
 nav .logo img{height:clamp(30px,calc(40*var(--u)),44px);width:auto;display:block}
-footer .flogo{height:34px;width:auto;display:block;margin-bottom:6px;flex-basis:100%;max-width:max-content}
+footer .flogo{height:34px;width:auto;display:block}
 /* Link de cotação do painel (sem botão) */
 .cta-link{margin-top:auto;margin-left:14px;color:var(--air);font-weight:500;font-size:15px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;padding:10px 0;transition:color .2s}
 .cta-link:hover{color:var(--ink)}
+
+/* Redes sociais */
+.navr{display:flex;align-items:center;gap:14px}
+.redes{display:flex;align-items:center;gap:6px}
+.redes a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--mute);border:1px solid var(--line);transition:color .2s,border-color .2s,background .2s,transform .2s}
+.redes a:hover,.redes a:focus-visible{color:var(--ink);border-color:var(--air);background:rgba(79,195,240,.12);transform:translateY(-2px)}
+.redes svg{width:18px;height:18px}
+.redes.topo a{width:36px;height:36px;border-color:transparent}.redes.topo svg{width:17px;height:17px}
+.contato-redes{margin-top:6px}
+.fhead{flex-basis:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:10px}
+@media (max-width:1240px){.redes.topo{display:none}}

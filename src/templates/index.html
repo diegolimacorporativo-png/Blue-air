@@ -17,7 +17,7 @@
 <nav aria-label="Principal">
   <a class="logo" href="#topo" aria-label="{{empresa.nome}}, início"><img src="assets/logo-blue-air.webp" alt="{{empresa.nome}}" width="579" height="180"></a>
   <ul><li><a href="#produtos">Produtos</a></li><li><a href="#por-dentro">Tecnologia</a></li><li><a href="#empresa">Empresa</a></li><li><a href="#perguntas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul>
-  <a class="pill dark" href="#contato">Pedir cotação</a>
+  <div class="navr">{{{redes_topo}}}<a class="pill dark" href="#contato">Pedir cotação</a></div>
 </nav>
 
 <!-- HISTÓRIA -->
@@ -185,6 +185,7 @@
         <div><span>Telefone comercial</span>{{empresa.telefone}}</div>
         <div><span>E-mail</span>{{empresa.email}}</div>
         <div><span>Endereço</span>{{empresa.endereco}}, {{empresa.cidade}}, {{empresa.uf}}</div>
+        <div><span>Redes sociais</span>{{{redes_contato}}}</div>
       </div>
     </div>
     <form id="form" data-whatsapp="{{empresa.whatsapp_numero}}">
@@ -203,7 +204,7 @@
 </section>
 </main>
 <a class="wa-fab" href="{{wa_link}}" target="_blank" rel="noopener" aria-label="Falar com a {{empresa.nome}} no WhatsApp">{{{wa_icone}}}<span>Fale no WhatsApp</span></a>
-<footer><div class="wrap"><img class="flogo" src="assets/logo-blue-air.webp" alt="{{empresa.nome}}" width="579" height="180" loading="lazy"><address style="font-style:normal">{{empresa.nome}} · {{empresa.endereco}}, {{empresa.cidade}}, {{empresa.uf}} · {{empresa.telefone}} · {{empresa.email}}</address><span><a href="privacidade.html">Política de Privacidade e cookies</a> · {{rodape_nota}}</span></div></footer>
+<footer><div class="wrap"><div class="fhead"><img class="flogo" src="assets/logo-blue-air.webp" alt="{{empresa.nome}}" width="579" height="180" loading="lazy">{{{redes_rodape}}}</div><address style="font-style:normal">{{empresa.nome}} · {{empresa.endereco}}, {{empresa.cidade}}, {{empresa.uf}} · {{empresa.telefone}} · {{empresa.email}}</address><span><a href="privacidade.html">Política de Privacidade e cookies</a> · {{rodape_nota}}</span></div></footer>
 
 <script src="js/interface.js"></script>
 <script src="js/fibras.js"></script>
