@@ -1,0 +1,26 @@
+[
+  {
+    "regiao": "Região Central",
+    "nome": "Juelso Ronchini",
+    "telefone": "+55 (11) 98339-6060",
+    "email": "juelso.ronchini@gmail.com"
+  },
+  {
+    "regiao": "Região Sul",
+    "nome": "Fernando Timmermans Kunz",
+    "telefone": "+55 (47) 98815-1771",
+    "email": "kunz@blueairsystems.com.br"
+  },
+  {
+    "regiao": "América Latina",
+    "nome": "Ing. Carlos Kinbaum",
+    "telefone": "+54 (911) 5105-8388",
+    "email": "carlosk@blueairsystems.com.br"
+  },
+  {
+    "regiao": "América Latina",
+    "nome": "Eng. Rainer Weitbrecht",
+    "telefone": "+55 (11) 97666-6310",
+    "email": "rainerw@blueairsystems.com.br"
+  }
+]

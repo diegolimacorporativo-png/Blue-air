@@ -1,0 +1,12 @@
+{
+  "name": "blueair-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site da Blue Air Systems Brasil",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node servidor.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

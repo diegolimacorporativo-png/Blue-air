@@ -1,0 +1,86 @@
+[
+  {
+    "imagem": "assets/ig1.webp",
+    "link": "https://www.instagram.com/p/C8ar4MvJxfa/",
+    "legenda": "Secador de resina instalado",
+    "data": "jun. 2024",
+    "video": false
+  },
+  {
+    "imagem": "assets/ig2.webp",
+    "link": "https://www.instagram.com/p/DB4dCKyxtBb/",
+    "legenda": "Secagem sem sílica e sem água",
+    "data": "nov. 2024",
+    "video": false
+  },
+  {
+    "imagem": "assets/ig3.webp",
+    "link": "https://www.instagram.com/reel/C9vhyZ4R0L-/",
+    "legenda": "Climatização industrial",
+    "data": "jul. 2024",
+    "video": true
+  },
+  {
+    "imagem": "assets/ig4.webp",
+    "link": "https://www.instagram.com/reel/C_JgtTxRN-a/",
+    "legenda": "Interplast Joinville 2024",
+    "data": "ago. 2024",
+    "video": true
+  },
+  {
+    "imagem": "assets/ig5.webp",
+    "link": "https://www.instagram.com/p/DOcePzYjK9d/",
+    "legenda": "Visita à Febrava",
+    "data": "set. 2025",
+    "video": false
+  },
+  {
+    "imagem": "assets/ig6.webp",
+    "link": "https://www.instagram.com/reel/DFYrfsXxd0O/",
+    "legenda": "Plástico Brasil 2025",
+    "data": "jan. 2025",
+    "video": true
+  },
+  {
+    "imagem": "assets/ig7.webp",
+    "link": "https://www.instagram.com/reel/DKpAbCnRsh2/",
+    "legenda": "Equipamento em operação",
+    "data": "jun. 2025",
+    "video": true
+  },
+  {
+    "imagem": "assets/ig8.webp",
+    "link": "https://www.instagram.com/reel/C2GKzSzpP3Q/",
+    "legenda": "Ar-condicionado industrial",
+    "data": "jan. 2024",
+    "video": true
+  },
+  {
+    "imagem": "assets/ig9.webp",
+    "link": "https://www.instagram.com/reel/DF9DzaiIQXm/",
+    "legenda": "Convite Plástico Brasil 2025",
+    "data": "fev. 2025",
+    "video": true
+  },
+  {
+    "imagem": "assets/ig10.webp",
+    "link": "https://www.instagram.com/p/C-bONPSx-fP/",
+    "legenda": "Convite Interplast 2024",
+    "data": "ago. 2024",
+    "video": false
+  },
+  {
+    "imagem": "assets/ig11.webp",
+    "link": "https://www.instagram.com/p/DOYpcIMANOC/",
+    "legenda": "Seja um representante",
+    "data": "set. 2025",
+    "video": false
+  },
+  {
+    "imagem": "assets/ig12.webp",
+    "link": "https://www.instagram.com/reel/DFEpVIAxrrX/",
+    "legenda": "Tecnologia da Áustria",
+    "data": "jan. 2025",
+    "video": true
+  }
+]

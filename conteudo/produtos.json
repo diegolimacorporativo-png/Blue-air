@@ -1,0 +1,205 @@
+[
+  {
+    "id": "rdl",
+    "modelo3d": "rdl",
+    "aba": "RDL · RLX",
+    "subtitulo": "Secadores de resina",
+    "nome": "Secadores de resina por ar comprimido",
+    "nome_seo": "Secador de resina por ar comprimido RDL / RLX",
+    "categoria": "Secador de resina",
+    "selo": "Plug and play",
+    "imagem": "assets/p-rdl.webp",
+    "imagem_alt": "Secador de resina RDL-300 em inox",
+    "descricao": "Secam a resina com ar comprimido pré-seco, da rede do cliente ou da exaustão da sopradora. Funcionam com todas as resinas, inclusive PET.",
+    "especificacoes": [
+      [
+        "Capacidade",
+        "24–200 kg/h"
+      ],
+      [
+        "Secagem",
+        "20–180 °C"
+      ],
+      [
+        "Ponto de orvalho",
+        "−68 °C"
+      ],
+      [
+        "Economia*",
+        "até 90%"
+      ]
+    ],
+    "vantagens": [
+      "Ponto de orvalho baixo e constante",
+      "Manutenção praticamente zero",
+      "Todas as resinas, inclusive PET",
+      "Sem água gelada",
+      "Sem partes móveis",
+      "RDL-R usa o ar de exaustão da sopradora",
+      "RDL-C com compressor embutido",
+      "Recupera até 70% da energia (RDL-C)"
+    ],
+    "comparativo": [
+      [
+        "Energia, secador por dessecante",
+        100,
+        "100%"
+      ],
+      [
+        "Energia, RDL por ar comprimido",
+        10,
+        "até 10%*"
+      ]
+    ],
+    "nota_comparativo": "Comparação informada pelo fabricante.",
+    "nota_3d": "<b>Demonstração.</b> Montado a partir do catálogo da fábrica. Com o arquivo CAD, as medidas e as peças ficam exatas."
+  },
+  {
+    "id": "dms",
+    "modelo3d": "dms",
+    "aba": "DMS",
+    "subtitulo": "Desumidificador de molde",
+    "nome": "Dry Mold System",
+    "nome_seo": "Desumidificador de molde DMS (Dry Mold System)",
+    "categoria": "Desumidificador de molde",
+    "selo": "Sem condensação",
+    "imagem": "assets/p-dms.webp",
+    "imagem_alt": "Desumidificador de molde DMS azul",
+    "descricao": "Cria um clima seco ao redor do molde, em circuito fechado. Acaba com a condensação e com o efeito casca de laranja, e permite água de resfriamento mais fria o ano todo.",
+    "especificacoes": [
+      [
+        "Vazão",
+        "500–2.500 Nm³/h"
+      ],
+      [
+        "Ponto de orvalho",
+        "4 °C"
+      ],
+      [
+        "Água de resfriamento",
+        "abaixo de 6 °C"
+      ],
+      [
+        "Consumo",
+        "0,0007 kW/m³"
+      ]
+    ],
+    "vantagens": [
+      "Sem água gelada",
+      "Refrigeração PWM automática",
+      "Circuito fechado",
+      "Mesmas condições o ano todo",
+      "Ciclo de resfriamento mais curto",
+      "Enclausuramento sob medida",
+      "Livre de CFC",
+      "Retorno rápido do investimento"
+    ],
+    "comparativo": [
+      [
+        "Temperatura da água sem DMS",
+        100,
+        "aquecida para evitar condensação"
+      ],
+      [
+        "Com DMS",
+        35,
+        "abaixo de 6 °C"
+      ]
+    ],
+    "nota_comparativo": "Ilustração do efeito, sem escala real.",
+    "nota_3d": "<b>Esboço aproximado</b> feito a partir da foto. Com o arquivo CAD da fábrica, fica idêntico ao DMS real."
+  },
+  {
+    "id": "cac",
+    "modelo3d": "cac",
+    "aba": "CAC",
+    "subtitulo": "Ar gelado de sopro",
+    "nome": "Refrigeração por ar comprimido gelado",
+    "nome_seo": "Unidade de ar comprimido gelado CAC para sopro",
+    "categoria": "Refrigeração de ar de sopro",
+    "selo": "Para sopradoras",
+    "imagem": "assets/p-cac.webp",
+    "imagem_alt": "Unidade CAC com pinos de sopro e bloco de válvula",
+    "descricao": "Troca o ar de sopro comum por ar comprimido gelado dentro do frasco. O calor sai também pela superfície interna, o material sofre menos estresse e o ciclo fica mais curto.",
+    "especificacoes": [
+      [
+        "Ar de sopro",
+        "−35 °C"
+      ],
+      [
+        "Volumes",
+        "120 e 240 Nm³/h"
+      ],
+      [
+        "Tempo de resfriamento",
+        "até −40%"
+      ],
+      [
+        "Produtividade",
+        "até +50%"
+      ]
+    ],
+    "vantagens": [
+      "Compatível com quase todas as sopradoras",
+      "Totalmente automático",
+      "Pinos de sopro de design especial",
+      "Bloco de válvula para cada tipo de sopro",
+      "Retorno entre 1 mês e 1 ano",
+      "Livre de CFC"
+    ],
+    "comparativo": [
+      [
+        "Ciclo com ar de sopro comum",
+        100,
+        "100%"
+      ],
+      [
+        "Ciclo com CAC",
+        60,
+        "até 40% menor*"
+      ]
+    ],
+    "nota_comparativo": "Depende do produto. Dados do fabricante.",
+    "nota_3d": "<b>Esboço aproximado</b> feito a partir da foto. Com o arquivo CAD da fábrica, fica idêntico à unidade CAC real."
+  },
+  {
+    "id": "ac",
+    "modelo3d": "ac",
+    "aba": "Ar industrial",
+    "subtitulo": "Climatização",
+    "nome": "Ar-condicionado industrial",
+    "nome_seo": "Ar-condicionado industrial Blue Air",
+    "categoria": "Ar-condicionado industrial",
+    "selo": "Salas limpas",
+    "imagem": "assets/p-ac.webp",
+    "imagem_alt": "Unidade de ar-condicionado industrial",
+    "descricao": "Climatização sem dutos e sem bactérias, com baixo consumo de energia e manutenção simples. Sistema aprovado para salas limpas e que reduz a umidade do ambiente.",
+    "especificacoes": [
+      [
+        "Instalação",
+        "sem dutos"
+      ],
+      [
+        "Ar",
+        "sem bactérias"
+      ],
+      [
+        "Salas limpas",
+        "aprovado"
+      ],
+      [
+        "Consumo",
+        "baixo"
+      ]
+    ],
+    "vantagens": [
+      "Manutenção fácil e de baixo custo",
+      "Reduz a umidade do ambiente",
+      "Baixo consumo de energia",
+      "Aprovado para salas limpas"
+    ],
+    "comparativo": [],
+    "nota_comparativo": "Ficha técnica completa sob consulta.",
+    "nota_3d": "<b>Esboço aproximado</b> feito a partir da foto. Com o arquivo CAD da fábrica, fica idêntico ao equipamento real."
+  }
+]

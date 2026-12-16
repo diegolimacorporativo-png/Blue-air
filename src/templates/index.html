@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Este arquivo é um modelo. Os textos entre chaves vêm da pasta conteudo/. Não edite o site pela pasta dist/. -->
+{{{cabecalho_seo}}}
+<meta name="claude:search" content="Site de uma empresa de equipamentos industriais de secagem de resina e desumidificação de moldes. A rolagem conduz uma animação de fibras de luz azul até um painel com a linha de produtos; há fotos reais com visualização 3D, um secador 3D desmontável, perguntas frequentes, galeria do Instagram, representantes e cotação pelo WhatsApp.">
+<link rel="preload" href="fonts/geist-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+
+<!-- NAV -->
+<nav aria-label="Principal">
+  <a class="logo" href="#topo" aria-label="{{empresa.nome}}, início"><img src="assets/logo-blue-air.webp" alt="{{empresa.nome}}" width="579" height="180"></a>
+  <ul><li><a href="#produtos">Produtos</a></li><li><a href="#por-dentro">Tecnologia</a></li><li><a href="#empresa">Empresa</a></li><li><a href="#perguntas">Dúvidas</a></li><li><a href="#contato">Contato</a></li></ul>
+  <a class="pill dark" href="#contato">Pedir cotação</a>
+</nav>
+
+<!-- HISTÓRIA -->
+<main id="topo">
+<section id="story" aria-label="Apresentação">
+ <div id="stage">
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <p class="sr">Animação de fibras de luz azul que representam o ar comprimido: o ar se abre em leque, forma uma parede de partículas, vira um feixe, se torce em ampulheta e se fecha em um tubo até revelar a linha de produtos.</p>
+
+  <div class="blk" id="hero">
+    <span class="eb" data-scr>{{abertura.selo}}</span>
+    <h1 data-scr>{{{abertura_titulo}}}</h1>
+    <p class="para" id="heroP">{{abertura.texto}}</p>
+    <div class="btns"><a class="pill white" id="heroCta" href="#contato">{{abertura.botao}}</a><a class="pill dark" id="heroDemo" href="#como">{{abertura.botao2}}</a></div>
+  </div>
+
+  <div class="blk" id="secB">
+    <span class="eb" data-scr>{{tecnologia.selo}}</span>
+    <h2 data-scr>{{{tecnologia_titulo}}}</h2>
+    <p class="para">{{tecnologia.texto}}</p>
+  </div>
+
+  <div class="blk" id="secC">
+    <span class="eb" data-scr>{{solucao.selo}}</span>
+    <h2 data-scr>{{{solucao_titulo}}}</h2>
+  </div>
+
+  <!-- PAINEL DE PRODUTOS -->
+  <div id="produtos-painel" aria-label="Linha de produtos">
+    <div class="side">
+      <span class="eb">Linha de produtos</span>
+      <div id="tabs" style="display:contents">{{{painel_abas}}}</div>
+      <a class="cta cta-link" href="#contato">Pedir cotação</a>
+    </div>
+    <div class="main" id="pmain">{{{painel_conteudo}}}</div>
+  </div>
+ </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="sec" id="produtos">
+  <div class="wrap">
+    <span class="eb">{{secoes.produtos.selo}}</span>
+    <h2 style="margin-top:20px;max-width:18em">{{secoes.produtos.titulo}}</h2>
+    <div class="list" id="plist">{{{produtos_lista}}}</div>
+    <div class="why">
+      <div><span class="tag">Hoje, nesta demonstração</span><h3>3D aproximado</h3><ul><li>Montado a partir de fotos e do catálogo antigo da fábrica</li><li>Formas e proporções estimadas</li><li>Peças internas simplificadas</li><li>Serve para mostrar a experiência, não o equipamento exato</li></ul></div>
+      <div><span class="tag ok">Com os arquivos da fábrica</span><h3>3D idêntico ao real</h3><ul><li>Cada peça com a medida e o formato exatos</li><li>Desmontagem na ordem real de montagem</li><li>Peças internas de verdade: bicos, trocadores, compressores</li><li>O mesmo 3D serve para catálogo, feiras e vídeos</li></ul></div>
+      <div><span class="tag">O que precisamos do cliente</span><h3>Documentos necessários</h3><ol>
+        <li><div><b>Arquivos 3D (CAD) dos equipamentos</b><span>STEP, IGES ou SolidWorks, pedidos à fábrica na Áustria.</span></div></li>
+        <li><div><b>Fichas técnicas atualizadas</b><span>Para confirmar números como vazão, capacidade e consumo.</span></div></li>
+        <li><div><b>Fotos em alta resolução</b><span>Dos equipamentos e de instalações no Brasil.</span></div></li>
+        <li><div><b>Autorização de uso da marca</b><span>Para usar imagens e materiais da matriz.</span></div></li>
+      </ol></div>
+    </div>
+  </div>
+</section>
+
+<!-- POR DENTRO / 3D -->
+<section class="sec" id="por-dentro">
+  <div class="wrap grid">
+    <div>
+      <span class="eb">{{secoes.por_dentro.selo}}</span>
+      <h2 style="margin-top:20px">{{secoes.por_dentro.titulo}}</h2>
+      <p class="lead">{{secoes.por_dentro.texto}}</p>
+      <ul class="parts" id="parts">{{{pecas}}}</ul>
+    </div>
+    <div class="stage3d" id="stage3d" aria-label="Secador em 3D. Passe o mouse para desmontar e arraste para girar.">
+      <div class="labels" id="labels"></div>
+      <div class="hint"><span id="hintTxt">Passe o mouse para desmontar</span><button id="toggle" type="button">Desmontar</button></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="sec" id="como">
+  <div class="wrap">
+    <span class="eb">{{secoes.como.selo}}</span>
+    <h2 style="margin-top:20px;max-width:16em">{{secoes.como.titulo}}</h2>
+    <p class="lead">{{secoes.como.texto}}</p>
+    <div class="flow">
+      <svg id="flowSvg" viewBox="0 0 1200 280" role="img" aria-label="Caminho do ar: compressor, expansão, aquecimento e funil de resina">
+        <defs><linearGradient id="pipe" x1="0" x2="1"><stop offset="0" stop-color="#1d6fc0"/><stop offset=".5" stop-color="#4fc3f0"/><stop offset="1" stop-color="#e8f6ff"/></linearGradient></defs>
+        <path id="air" d="M120 160 H960 C1000 160 1010 110 1010 80" fill="none" stroke="url(#pipe)" stroke-width="12" stroke-linecap="round" opacity=".25"/>
+        <g fill="none" stroke="#c9d6e6" stroke-width="2">
+          <rect x="40" y="100" width="120" height="120" rx="14"/><circle cx="100" cy="160" r="30"/>
+          <path d="M360 130 L420 145 L420 175 L360 190 Z"/>
+          <rect x="640" y="115" width="110" height="90" rx="12"/><path d="M660 140 q10 -12 20 0 t20 0 t20 0 M660 160 q10 -12 20 0 t20 0 t20 0 M660 180 q10 -12 20 0 t20 0 t20 0" opacity=".7"/>
+          <path d="M950 30 h120 v120 l-60 60 l-60 -60 Z"/>
+        </g>
+        <g id="dots"></g>
+        <g font-family="Geist, sans-serif" font-size="17" fill="#f2f5f8" text-anchor="middle"><text x="100" y="252">Compressor</text><text x="390" y="252">Expansão</text><text x="695" y="252">Aquecimento</text><text x="1010" y="252">Funil de resina</text></g>
+        <g font-family="Geist, sans-serif" font-size="14" fill="#8fa3ba" text-anchor="middle"><text x="265" y="135">ar seco, pressurizado</text><text x="545" y="135" fill="#4fc3f0">orvalho até −68 °C</text><text x="860" y="135" fill="#e8f6ff">20 a 180 °C</text></g>
+      </svg>
+      <div class="steps" id="steps">
+        <div><b>Ar comprimido</b><span>Da rede do cliente ou da exaustão da sopradora.</span></div>
+        <div><b>Expansão</b><span>Ao voltar à pressão atmosférica, o ar fica extremamente seco.</span></div>
+        <div><b>Aquecimento</b><span>O ar é aquecido até a temperatura certa para cada resina.</span></div>
+        <div><b>Secagem</b><span>Os bicos em anel espalham o ar por igual dentro do funil.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EMPRESA -->
+<section class="sec" id="empresa">
+  <div class="wrap grid">
+    <div>
+      <span class="eb">{{secoes.empresa.selo}}</span>
+      <h2 style="margin-top:20px">{{secoes.empresa.titulo}}</h2>
+      <p class="lead">{{secoes.empresa.texto}}</p>
+      <ol class="tl">{{{linha_do_tempo}}}</ol>
+    </div>
+    <div>
+      <div class="map">
+        <svg viewBox="0 0 500 400" aria-label="Rota de Kundl, Áustria, até Sorocaba, Brasil">
+          <path class="arc" d="M360 90 C 300 60, 120 120, 150 300" fill="none" stroke="#4fc3f0" stroke-width="2"/>
+          <circle cx="360" cy="90" r="6" fill="#e8f6ff"/><circle cx="360" cy="90" r="16" fill="none" stroke="#e8f6ff" opacity=".3"/>
+          <text x="378" y="86" fill="#f2f5f8" font-family="Geist" font-size="15">Kundl, Áustria</text><text x="378" y="106" fill="#8fa3ba" font-family="Geist" font-size="13">matriz</text>
+          <circle cx="150" cy="300" r="6" fill="#4fc3f0"/><circle cx="150" cy="300" r="16" fill="none" stroke="#4fc3f0" opacity=".4"/>
+          <text x="170" y="296" fill="#f2f5f8" font-family="Geist" font-size="15">Sorocaba, SP</text><text x="170" y="316" fill="#8fa3ba" font-family="Geist" font-size="13">produção e assistência</text>
+        </svg>
+      </div>
+      <div class="fairs">{{{feiras}}}</div>
+    </div>
+  </div>
+</section>
+
+<!-- REPRESENTANTES -->
+<section class="sec" id="representantes">
+  <div class="wrap">
+    <span class="eb">{{secoes.representantes.selo}}</span>
+    <h2 style="margin-top:20px">{{secoes.representantes.titulo}}</h2>
+    <div class="reps" id="reps">{{{representantes}}}</div>
+  </div>
+</section>
+
+<!-- PERGUNTAS -->
+<section class="sec" id="perguntas">
+  <div class="wrap">
+    <span class="eb">{{secoes.perguntas.selo}}</span>
+    <h2 style="margin-top:20px">{{secoes.perguntas.titulo}}</h2>
+    <div class="faq">{{{perguntas}}}</div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="sec" id="instagram">
+  <div class="wrap">
+    <div class="ighead"><div><span class="eb">{{secoes.instagram.selo}}</span><h2 style="margin-top:20px">{{secoes.instagram.titulo}}</h2></div>
+    <a class="pill dark" href="{{empresa.redes.instagram}}" target="_blank" rel="noopener">Seguir no Instagram</a></div>
+    <div class="igrid" id="igrid">{{{instagram}}}</div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="sec" id="contato">
+  <div class="wrap grid">
+    <div>
+      <span class="eb">{{secoes.contato.selo}}</span>
+      <h2 style="margin-top:20px">{{secoes.contato.titulo}}</h2>
+      <p class="lead">{{secoes.contato.texto}}</p>
+      <div class="contact">
+        <div><span>WhatsApp</span><a class="wa-line" href="{{wa_link}}" target="_blank" rel="noopener">{{{wa_icone}}}{{empresa.whatsapp}}</a></div>
+        <div><span>Telefone comercial</span>{{empresa.telefone}}</div>
+        <div><span>E-mail</span>{{empresa.email}}</div>
+        <div><span>Endereço</span>{{empresa.endereco}}, {{empresa.cidade}}, {{empresa.uf}}</div>
+      </div>
+    </div>
+    <form id="form" data-whatsapp="{{empresa.whatsapp_numero}}">
+      <label>Nome<input id="fNome" required autocomplete="name"></label>
+      <label>Empresa<input id="fEmp" required autocomplete="organization"></label>
+      <label>Equipamento<select id="fEq">{{{opcoes_equipamento}}}<option>Ainda não sei</option></select></label>
+      <label>Processo<select id="fProc"><option>Injeção</option><option>Sopro / PET</option><option>Extrusão</option><option>Termoformagem</option><option>Outro</option></select></label>
+      <label>Resina<input id="fRes" placeholder="Ex.: PET, PA, PC"></label>
+      <label>Produção aproximada<input id="fKg" placeholder="Ex.: 80 kg/h"></label>
+      <label class="full">Mensagem<textarea id="fMsg" placeholder="Conte o problema que quer resolver"></textarea></label>
+      <p class="lgpd">Usamos esses dados só para responder à sua cotação. Ao enviar, a mensagem abre no WhatsApp da {{empresa.nome}}. Saiba mais na <a href="privacidade.html">Política de Privacidade</a>.</p>
+      <button class="pill white wa-btn" type="submit">{{{wa_icone}}}Enviar pelo WhatsApp</button>
+      <p class="out" id="out"></p>
+    </form>
+  </div>
+</section>
+</main>
+<a class="wa-fab" href="{{wa_link}}" target="_blank" rel="noopener" aria-label="Falar com a {{empresa.nome}} no WhatsApp">{{{wa_icone}}}<span>Fale no WhatsApp</span></a>
+<footer><div class="wrap"><img class="flogo" src="assets/logo-blue-air.webp" alt="{{empresa.nome}}" width="579" height="180" loading="lazy"><address style="font-style:normal">{{empresa.nome}} · {{empresa.endereco}}, {{empresa.cidade}}, {{empresa.uf}} · {{empresa.telefone}} · {{empresa.email}}</address><span><a href="privacidade.html">Política de Privacidade e cookies</a> · {{rodape_nota}}</span></div></footer>
+
+<script src="js/interface.js"></script>
+<script src="js/fibras.js"></script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module" src="js/equipamento3d.js"></script>
+</body>
+</html>

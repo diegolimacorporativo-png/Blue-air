@@ -1,0 +1,30 @@
+[
+  {
+    "pergunta": "O que é um secador de resina por ar comprimido?",
+    "resposta": "É um secador que usa o ar comprimido seco da própria fábrica. Ao se expandir até a pressão atmosférica, o ar fica com ponto de orvalho muito baixo, é aquecido e passa pela resina retirando a umidade. Não usa roda dessecante nem água gelada."
+  },
+  {
+    "pergunta": "Qual a diferença para o secador com dessecante?",
+    "resposta": "O secador por dessecante precisa regenerar a sílica e tem mais partes móveis. O RDL da Blue Air não tem dessecante nem partes móveis, mantém o ponto de orvalho constante em até −68 °C e, segundo o fabricante, gasta até 90% menos energia."
+  },
+  {
+    "pergunta": "O secador funciona com PET?",
+    "resposta": "Sim. O RDL seca todas as resinas, inclusive PET, com temperatura de secagem de 20 a 180 °C e capacidade de 24 a 200 kg/h."
+  },
+  {
+    "pergunta": "Como evitar condensação no molde sem água gelada?",
+    "resposta": "O DMS (Dry Mold System) cria um clima seco em volta do molde, com ar a ponto de orvalho de 4 °C em circuito fechado. Assim a água de resfriamento pode ficar abaixo de 6 °C o ano todo, sem condensação e sem efeito casca de laranja."
+  },
+  {
+    "pergunta": "O ar gelado de sopro CAC funciona em qualquer sopradora?",
+    "resposta": "O CAC é compatível com praticamente todas as máquinas de sopro. Ele injeta ar comprimido a −35 °C dentro do frasco e pode reduzir o tempo de resfriamento em até 40%, dependendo do produto."
+  },
+  {
+    "pergunta": "Os equipamentos são importados?",
+    "resposta": "A tecnologia é da Blue Air Systems GmbH, fundada em 2010 na Áustria. Desde 2022 a maior parte dos equipamentos vendidos no Brasil é produzida em Sorocaba, SP, com o know-how da matriz."
+  },
+  {
+    "pergunta": "Vocês têm assistência técnica no Brasil?",
+    "resposta": "Sim. A assistência técnica sai de Sorocaba, SP, e há representantes comerciais nas regiões Central e Sul e na América Latina."
+  }
+]

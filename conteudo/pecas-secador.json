@@ -1,0 +1,42 @@
+[
+  {
+    "id": "terminal",
+    "nome": "Terminal de controle",
+    "texto": "Gira e se destaca do corpo."
+  },
+  {
+    "id": "tampa",
+    "nome": "Tampa do funil",
+    "texto": "Recebe a alimentação de material."
+  },
+  {
+    "id": "sensor",
+    "nome": "Sensor de material",
+    "texto": "Monitora o nível de resina."
+  },
+  {
+    "id": "extensao",
+    "nome": "Anel de extensão",
+    "texto": "Aumenta ou reduz o funil."
+  },
+  {
+    "id": "conector",
+    "nome": "Anel de conexão rápida",
+    "texto": "Trava os módulos sem ferramentas."
+  },
+  {
+    "id": "bicos",
+    "nome": "Bicos em anel",
+    "texto": "Espalham o ar seco por igual."
+  },
+  {
+    "id": "funil",
+    "nome": "Funil em inox",
+    "texto": "Isolado termicamente."
+  },
+  {
+    "id": "modulo",
+    "nome": "Módulo de ar",
+    "texto": "Gera o ar de processo."
+  }
+]

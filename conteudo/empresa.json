@@ -1,0 +1,26 @@
+{
+  "linha_do_tempo": [
+    {
+      "ano": "2010",
+      "texto": "Fundação da Blue Air Systems GmbH em Kundl, na Áustria."
+    },
+    {
+      "ano": "2015",
+      "texto": "A Wachter Kommerz se torna representante oficial da Blue Air Systems no Brasil."
+    },
+    {
+      "ano": "2022",
+      "texto": "Nasce a Blue Air Systems Brasil, com sede e produção em Sorocaba, SP."
+    }
+  ],
+  "feiras": [
+    {
+      "data": "Agosto de 2024",
+      "nome": "Interplast Joinville"
+    },
+    {
+      "data": "Março de 2025",
+      "nome": "Plástico Brasil"
+    }
+  ]
+}

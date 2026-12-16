@@ -1,0 +1,101 @@
+{
+  "_leia_me": "Textos gerais, contatos e SEO. Depois de editar, rode: npm run build",
+  "dominio": "https://blueairsystems.com.br",
+  "empresa": {
+    "nome": "Blue Air Systems Brasil",
+    "razao_social": "",
+    "cnpj": "",
+    "endereco": "Alameda Guarantã, 104",
+    "cidade": "Sorocaba",
+    "uf": "SP",
+    "telefone": "(11) 4151-4423",
+    "telefone_intl": "+55-11-4151-4423",
+    "whatsapp": "(11) 9 4149-7461",
+    "whatsapp_numero": "5511941497461",
+    "email": "info@blueairsystems.com.br",
+    "fundacao_brasil": "2022-11",
+    "redes": {
+      "instagram": "https://www.instagram.com/blueairsystemsbrasil",
+      "facebook": "https://www.facebook.com/profile.php?id=61557758885954",
+      "linkedin": "https://www.linkedin.com/company/wachter-kommerz-ltda."
+    },
+    "whatsapp_mensagem": "Olá! Vim pelo site e gostaria de falar com a Blue Air Systems."
+  },
+  "privacidade": {
+    "encarregado_nome": "",
+    "encarregado_email": "",
+    "prazo_cotacoes": "",
+    "atualizada_em": "16 de dezembro de 2026"
+  },
+  "seo": {
+    "titulo": "Secador de Resina e Desumidificador de Molde | Blue Air Systems Brasil",
+    "descricao": "Secador de resina por ar comprimido sem dessecante, desumidificador de molde sem água gelada e ar gelado de sopro. Tecnologia austríaca produzida em Sorocaba, SP. Peça sua cotação.",
+    "titulo_compartilhar": "Secador de resina sem dessecante e desumidificador de molde | Blue Air Systems",
+    "descricao_compartilhar": "Secagem de resina com ar comprimido, sem água gelada e sem dessecante. Tecnologia austríaca, produzida e atendida no Brasil.",
+    "imagem_compartilhar": "og.jpg"
+  },
+  "abertura": {
+    "selo": "Secagem por ar comprimido",
+    "titulo": [
+      "Resina seca com ar comprimido.",
+      "Sem água gelada e sem dessecante."
+    ],
+    "texto": "Secadores, desumidificadores de molde e refrigeração de ar de sopro para a indústria do plástico. Tecnologia austríaca, produzida e atendida no Brasil.",
+    "botao": "Pedir cotação",
+    "botao2": "Ver como funciona"
+  },
+  "tecnologia": {
+    "selo": "A tecnologia",
+    "titulo": [
+      "O ar que já existe na fábrica",
+      "vira ar de secagem."
+    ],
+    "texto": "O ar comprimido seco se expande até a pressão normal, o ponto de orvalho despenca e o ar é aquecido na temperatura certa para cada resina. Sem roda dessecante, sem água gelada e sem partes móveis."
+  },
+  "solucao": {
+    "selo": "A solução",
+    "titulo": [
+      "Tecnologia austríaca,",
+      "produzida em Sorocaba."
+    ]
+  },
+  "secoes": {
+    "produtos": {
+      "selo": "Produtos",
+      "titulo": "Quatro equipamentos para os gargalos da produção de plástico."
+    },
+    "por_dentro": {
+      "selo": "Por dentro do secador",
+      "titulo": "Módulos que encaixam em segundos.",
+      "texto": "O secador é montado em anéis empilhados. Para aumentar o funil, basta encaixar um anel de extensão. Para limpar, ele se abre sem ferramentas. Passe o mouse sobre uma peça da lista para encontrá-la no 3D."
+    },
+    "como": {
+      "selo": "Como funciona",
+      "titulo": "Do compressor ao funil, só ar seco.",
+      "texto": "O RDL usa ar comprimido pré-secado, vindo do compressor do cliente ou do ar de exaustão da sopradora. No modelo RDL-C, até 70% da energia do ar comprimido volta como calor para pré-aquecer a resina."
+    },
+    "empresa": {
+      "selo": "Quem somos",
+      "titulo": "Projetado no Tirol austríaco. Produzido e atendido no Brasil.",
+      "texto": "A Blue Air Systems fabrica equipamentos de secagem, desumidificação e resfriamento para a indústria do plástico, com foco em economia de energia, produtividade e sustentabilidade. A maior parte dos equipamentos vendidos no Brasil é produzida em Sorocaba, com o know-how da matriz austríaca."
+    },
+    "representantes": {
+      "selo": "Representantes",
+      "titulo": "Atendimento técnico perto da sua fábrica."
+    },
+    "perguntas": {
+      "selo": "Perguntas frequentes",
+      "titulo": "Secagem de resina e desumidificação de molde, sem rodeios."
+    },
+    "instagram": {
+      "selo": "No Instagram",
+      "titulo": "Equipamentos em operação e feiras."
+    },
+    "contato": {
+      "selo": "Cotação",
+      "titulo": "Conte o seu processo. Respondemos com a solução.",
+      "texto": "Preencha em menos de um minuto. A mensagem já chega organizada no WhatsApp da equipe técnica."
+    }
+  },
+  "rodape_nota": "* Valores informados pelo fabricante."
+}
