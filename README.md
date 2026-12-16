@@ -37,7 +37,7 @@ blueair-site/
 ├── build.mjs                  junta tudo e gera o site pronto em dist/
 ├── servidor.mjs               abre o site no seu computador para testar
 ├── vercel.json                configuração de publicação na Vercel
-├── materiais/                 PDFs de diagnóstico e comparativo, vídeo narrado e roteiro
+├── materiais/                 PDFs de diagnóstico e comparativo
 └── dist/                      SITE PRONTO (gerado automaticamente, não edite)
 ```
 
