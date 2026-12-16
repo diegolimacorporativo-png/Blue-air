@@ -1,5 +1,7 @@
 # Site Blue Air Systems Brasil
 
+No ar (prévia na Vercel): https://blue-airr.vercel.app
+
 Site institucional com a história animada em fibras de ar, os equipamentos em 3D, a linha de produtos, as perguntas frequentes, a galeria do Instagram e a cotação pelo WhatsApp.
 
 O projeto foi feito para ser fácil de manter. **Quase tudo o que muda no dia a dia está na pasta `conteudo/`, em arquivos de texto simples.** Não é preciso mexer no código para trocar um texto, um produto, um telefone ou uma foto.
